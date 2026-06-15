@@ -1,0 +1,58 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+taskmanager
+tests/test_task
+
+# Executables
+*.out
+*.app
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# CMake and build systems
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+build/
+dist/
+*.cmake
+
+# Data and runtime files
+data/tasks.dat
+data/tasks.dat.tmp
+data/test_tasks.dat
+*.dat
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+*.log
+
+# Compiler and linker outputs
+*.su
+*.gch
+*.pch
+
+# Debugging
+*.dSYM/
+*.su
+vgcore.*
+
+# Temporary files
+*.bak
+*.backup
+.~*
